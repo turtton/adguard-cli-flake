@@ -1,17 +1,17 @@
 {
-  "version": "1.4.13",
+  "version": "1.5.2",
   "sources": {
     "x86_64-linux": {
-      "url": "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.4.13-release/adguard-cli-1.4.13-linux-x86_64.tar.gz",
-      "hash": "sha256-BXXJojl/wVN9nIITgR8NeYZ6eVPySB8+lne9Pwos+Iw="
+      "url": "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.5.2/adguard-cli-1.5.2-linux-x86_64.tar.gz",
+      "hash": "sha256-I2cUOi7bB75eWDhpQEpv6nkJk6x0O2JGPRqRfQiTJZI="
     },
     "aarch64-linux": {
-      "url": "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.4.13-release/adguard-cli-1.4.13-linux-aarch64.tar.gz",
-      "hash": "sha256-YHrwPtg1Y9jUFioqPlye0NBdbVtzhA7EH7XFxXPQmkU="
+      "url": "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.5.2/adguard-cli-1.5.2-linux-aarch64.tar.gz",
+      "hash": "sha256-Ovnx74swBARPS1N4FaS4eF6AQBEhfy7BfQZYD8UBA8Y="
     },
     "x86_64-darwin": {
-      "url": "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.4.13-release/adguard-cli-1.4.13-macos.tar.gz",
-      "hash": "sha256-f5F6pXRGlc58mvhw33IGGzOxfgfCM/H6ajgcn8FnUGU="
+      "url": "https://github.com/AdguardTeam/AdGuardCLI/releases/download/v1.5.2/adguard-cli-1.5.2-macos.tar.gz",
+      "hash": "sha256-1Cyy6bpJOo2bkupTJyJ8PIAlmkq7ujqUBvXd35KSlPo="
     }
   }
 }
